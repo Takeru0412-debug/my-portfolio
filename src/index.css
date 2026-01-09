@@ -10,7 +10,7 @@ body {
   background: #07070b;
 }
 
-/* 軽いノイズ */
+/* うっすらノイズ（軽量） */
 body::before {
   content: "";
   position: fixed;
@@ -21,7 +21,7 @@ body::before {
   mix-blend-mode: overlay;
 }
 
-/* ネオン見出し */
+/* ネオン */
 .neon {
   color: #fff;
   text-shadow: 0 0 10px rgba(255, 0, 60, 0.55), 0 0 30px rgba(255, 0, 60, 0.25);
@@ -33,11 +33,24 @@ body::before {
   text-shadow: 0 0 10px rgba(255, 0, 60, 0.35), 0 0 24px rgba(255, 0, 60, 0.15);
 }
 
-/* 横スクロール用：スクロールバー隠す */
+/* 横スクロール：スクロールバーを隠す */
 .scrollbar-none {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
 .scrollbar-none::-webkit-scrollbar {
   display: none;
+}
+
+/* Electric border animation */
+@keyframes electricDash {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* Gooey nav */
+@keyframes blobFloat {
+  0% { transform: translateX(0) scale(1); }
+  50% { transform: translateX(6px) scale(1.03); }
+  100% { transform: translateX(0) scale(1); }
 }

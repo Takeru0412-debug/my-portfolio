@@ -33,15 +33,6 @@ export default function Hero({ profile }) {
             >
               VIEW PROJECTS
             </a>
-
-            {links.email ? (
-              <a
-                href={links.email}
-                className="rounded-full border border-white/15 bg-white/5 px-5 py-2 text-sm tracking-widest text-zinc-100 hover:bg-white/10 transition"
-              >
-                CONTACT
-              </a>
-            ) : null}
           </div>
         </div>
       </div>

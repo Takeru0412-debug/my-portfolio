@@ -16,6 +16,22 @@ export const profile = {
     "社内ローコードツール（Pleasanter）の運営や、データを活用した業務効率化アプリケーションの開発に取り組んでいます。",
   ],
 
+   idCard: {
+    school: "HAWKINS HIGH SCHOOL",
+    labelTop: "STUDENT I.D.",
+    name: "Takeru Yoshida",
+    studentId: "0412-DEBUG",
+    year: "2025 / 2026",
+    issueDate: "2025-11",
+    status: "Frontend Engineer",
+    notes: [
+      "趣味：映画鑑賞、Webアプリ作成、ゲーム（Steam）",
+      "好きな食べ物：寿司、海鮮、うどん、ラーメン",
+      "嫌いなもの：冬に吹く強い風",
+    ],
+    signature: "Takeru",
+  },
+
   skills: [
     "React",
     "JavaScript",
