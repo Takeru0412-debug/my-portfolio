@@ -1,14 +1,14 @@
 export const profile = {
-  name: "Yoshida Takeru",
+  name: "Y・T",
   role: "Frontend Engineer",
-  tagline: "暗闇に、UIの光を。",
+  tagline: "製造からエンジニア。不可能を可能に。。",
   location: "Sendai, JP",
 
   links: {
-    github: "https://github.com/Takeru0412-debug",
+    // github: "https://github.com/Takeru0412-debug",
     x: "",
     zenn: "",
-    email: "takeruyoshida2002@outlook.com",
+    // email: "takeruyoshida2002@outlook.com",
   },
 
   about: [
@@ -16,21 +16,30 @@ export const profile = {
     "社内ローコードツール（Pleasanter）の運営や、データを活用した業務効率化アプリケーションの開発に取り組んでいます。",
   ],
 
-   idCard: {
-    school: "HAWKINS HIGH SCHOOL",
+  idCard: {
+    school: "Frontend Engineer",
     labelTop: "STUDENT I.D.",
-    name: "Takeru Yoshida",
-    studentId: "0412-DEBUG",
-    year: "2025 / 2026",
+    name: "T・Y",
+    year: "23 years old",
     issueDate: "2025-11",
-    status: "Frontend Engineer",
+
+    // 👇 HawkinsIDCard の流れに合わせた順番
+    personal: [
+      { label: "ROLE", value: "Frontend Engineer" },
+      { label: "ENG EXP", value: "2 years (since 2024-3)" },
+      { label: "LOCATION", value: "Sendai, JP" },
+      { label: "FOCUS", value: "React / UI Design" },
+    ],
+
     notes: [
       "趣味：映画鑑賞、Webアプリ作成、ゲーム（Steam）",
       "好きな食べ物：寿司、海鮮、うどん、ラーメン",
       "嫌いなもの：冬に吹く強い風",
     ],
-    signature: "Takeru",
+    signature: "",
   },
+
+
 
   skills: [
     "React",
@@ -151,7 +160,7 @@ export const profile = {
 
   education: [
     {
-      title: "塩釜高等学校 卒業",
+      title: "高等学校 普通科卒業",
       period: "2018 - 2021",
       description: [
         "卒業後、製造・品質関連業務に従事",

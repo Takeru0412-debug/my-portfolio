@@ -8,7 +8,7 @@ export default function LightningBackground() {
         <Lightning
           hue={0}
           xOffset={0}
-          speed={0.9}
+          speed={0.0}
           intensity={2.0}
           size={1.15}
           alpha={1.0}
@@ -20,9 +20,9 @@ export default function LightningBackground() {
         <Lightning
           hue={2}
           xOffset={0.4}
-          speed={1.1}
+          speed={0.5}
           intensity={1.6}
-          size={1.45}
+          size={0.5}
           alpha={0.95}
         />
       </div>
